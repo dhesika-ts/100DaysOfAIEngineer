@@ -269,7 +269,11 @@ Before you finish Day 2:
 **What I learned today:**
 
 ```
-[Write your key takeaways]
+eye
+slicing and indexing
+np.nonzero
+random
+
 ```
 
 **Challenges I faced:**
